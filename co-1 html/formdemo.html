@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Form Elements Demo</title>
+    <style>
+        body {
+            background-color: #bdb8bd;
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: #000000;
+            text-align: center;
+        }
+        fieldset {
+            background-color: #eeecf0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        label {
+            font-weight: itlalic;
+        }
+        #b1 {
+           background-color: lightblue;
+        }
+        #b1:hover{
+            background-color: #eeecf0;
+            color: rgb(182, 10, 10);
+            cursor: pointer;
+        }
+        nav
+        {
+            background-color: rgb(110, 106, 106);
+        }
+
+
+        
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">Welcome to My Portfolio</h1>
+
+    <nav style="text-align: center;">
+        <buttontype="button" onclick="location.href='index.html'"></buttontype>
+        <buttontype="button">Personal Information</button>
+        <buttontype="button">Preferences</button>
+        <buttontype="button">Additional Information</button>
+    </nav>
+    <form action="#" method="get">
+        <fieldset style="width: 50%; margin: auto; border: 2px solid black; padding:20px;" >
+            <legend>Personal Information</legend>
+            <label>Full Name : </label>
+            <input type="text" id="fname" name="fname" placeholder="Enter your Full Name" required><br></br>
+            <label>Email : </label>
+            <input type="email" id="email" name="email" placeholder="Enter your Email" required><br></br>
+            <label>Password : </label>
+            <input type="password"  placeholder="Enter Password" required><br></br>
+            <label>DOB : </label>
+            <input type="date" placeholder="Enter your DOB" required><br></br>
+            <label>Website URL : </label>
+            <input typr="URL" placeholder="Enter Website URL" required><br></br>
+        </fieldset>
+
+        <fieldset style="width: 50%; margin: auto; border: 2px solid black; padding:20px;">
+            <legend>Preferences </legend>
+            <label>Select Gender : </label><br></br>
+            <input type="radio" id="male" name="gender" requried>
+            <label>Male</label>
+            <input type="radio" id="Female" name="gender" requried>
+            <label>Female</label><br></br>
+            <label>Languages:</label><br></br>
+            <label>Hindi</label>
+            <input type="checkbox" id="Languages" name="Languages"/><br></br>
+            <label>Telugu</label>
+            <input type="checkbox" id="Languages" name="Languages"/><br></br>
+            <label>English</label>
+            <input type="checkbox" id="Languages" name="Languages"/><br></br>
+            <label>Select Country</label>
+            <select id="Country" name="Country">
+                <option value="select">select country</option>
+                <option value="India">India</option>
+                <option value="England">England</option>
+                <option value="USA">USA</option>
+                <option value="Uk">UK</option>
+            </select>
+            <br></br>
+
+            <label>About Myself : </label><br></br>
+            <textarea id="About Myself" name="About Myself" rows="5" cols="50" placeholder="Tell us about Yourself"></textarea>
+
+        </fieldset>
+        <fieldset style="width: 50%; margin: auto; border: 2px solid black; padding:20px;">
+            <legend>Additional Information</legend>
+            <label>Upload File:</label><br></br>
+            <input type="file" id="file" action="Upload" accept=".jpg,.jepg,.png,.pdf" requried/><br></br>
+        </fieldset>
+
+        
+        <div class="buttons" style="text-align: center; margin-top: 20px;">
+            <input type="submit" id="b1" value="Submit" style="margin-right: 20px;"/>
+            <input type="reset" id="b1" value="Reset"/>
+        </div>
+    </form>
+</body>
+</html>
